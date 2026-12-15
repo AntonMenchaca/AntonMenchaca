@@ -4,7 +4,7 @@ Full Stack Software Engineer at **Citian Solutions**, building infrastructure an
  
 <p>
   <a href="https://www.linkedin.com/in/anton-menchaca/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://gitlab.com/"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"/></a>
+  <a href="https://gitlab.com/anton-citian"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"/></a>
   <a href="mailto:menchacanton@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -44,6 +44,6 @@ I work across data engineering, frontend, and DevOps while continuing to ship as
  
 ## Current Work
  
-Most of my active development happens on GitLab. See my [GitLab profile](https://gitlab.com/) for current projects.
+Most of my active development happens on GitLab. See my [GitLab profile](https://gitlab.com/anton-citian) for current projects.
  
 I'm always open to conversations about geospatial engineering, civic technology, or data infrastructure. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/anton-menchaca/) or [email](mailto:menchacanton@gmail.com).
